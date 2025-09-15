@@ -1,0 +1,102 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+} */
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 80px;
+  height: 34px;
+  /* border: 1px solid #000; */
+  border-radius: 20px;
+  box-shadow: 5px 3px 5px rgb(53, 53, 53);
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #3e3d3d;
+  border-radius: 34px;
+  transition: background-color 0.4s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider .icon {
+  position: absolute;
+  color: white;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.slider .sun {
+  transform: translateX(-12px);
+}
+
+.slider .moon {
+  transform: translateX(12px);
+}
+
+.switch input:checked + .slider {
+  background-color: #8cc7f8;
+}
+
+/* =========== light Mode ======================= */
+.lightBg {
+  background-color: #78bbf3;
+}
+
+.cardRow .cardBg {
+  background-color: #8cc7f8;
+  box-shadow: 5px 3px 5px rgba(53, 53, 53, 0.379);
+}
+
+.btn .btnLogin {
+  background-color: #6ebeff;
+  border: 1px solid #6ebeff;
+  color: #3e3d3d;
+}
+
+.btn .btnLogin:hover {
+  background-color: #6ebeff;
+  border: 1px solid #6ebeff;
+}
+/* =========== dark Mode ======================= */
+.darkBg {
+  background-color: #4e4e4e;
+}
+
+.cardRow .cardBgDark {
+  background-color: #4e4e4e;
+  border: 1px solid #fff9f900;
+  box-shadow: 5px 3px 5px 3px rgba(0, 0, 0, 0.379);
+}
+
+.btn .btnLoginDark {
+  background-color: #3e3d3d;
+  border: 1px solid #3e3d3d;
+}
+
+.btn .btnLoginDark:hover {
+  background-color: #3e3d3d;
+  border: 1px solid #3e3d3d;
+}
+
+.textForm {
+  color: #fff;
+}
+
+.toggleLabel .textToggle {
+  color: #fff;
+}
